@@ -1,6 +1,6 @@
 @import "tailwindcss" source(none);
-@source "../src";
 @import "tw-animate-css";
+@source "../src";
 
 @custom-variant dark (&:is(.dark *));
 
@@ -34,62 +34,50 @@
 }
 
 :root {
-  /* Default — Noor (warm charcoal + gold) */
-  --radius: 0.875rem;
-  --background: oklch(0.18 0.02 70);
-  --foreground: oklch(0.94 0.02 85);
-  --card: oklch(0.22 0.025 70);
-  --card-foreground: oklch(0.94 0.02 85);
-  --popover: oklch(0.22 0.025 70);
-  --popover-foreground: oklch(0.94 0.02 85);
-  --primary: oklch(0.78 0.14 75);                /* warm gold */
-  --primary-foreground: oklch(0.18 0.02 70);
-  --primary-glow: oklch(0.86 0.12 80);
-  --secondary: oklch(0.30 0.03 70);
-  --secondary-foreground: oklch(0.94 0.02 85);
-  --muted: oklch(0.26 0.02 70);
-  --muted-foreground: oklch(0.72 0.02 80);
-  --accent: oklch(0.45 0.10 180);                /* deep teal */
-  --accent-foreground: oklch(0.96 0.02 85);
-  --destructive: oklch(0.58 0.20 25);
-  --destructive-foreground: oklch(0.98 0 0);
-  --border: oklch(0.32 0.025 70);
-  --input: oklch(0.28 0.025 70);
-  --ring: oklch(0.78 0.14 75);
+  /* Noor 2.0 — single warm light theme */
+  color-scheme: light;
+  --radius: 1rem;
+
+  --background: #F7F5EF;
+  --foreground: #213B31;
+
+  --card: #FFFFFF;
+  --card-foreground: #213B31;
+
+  --popover: #FFFFFF;
+  --popover-foreground: #213B31;
+
+  --primary: #245B49;
+  --primary-foreground: #FFFFFF;
+  --primary-glow: #3B7961;
+
+  --secondary: #E5EDE3;
+  --secondary-foreground: #213B31;
+
+  --muted: #F0EEE8;
+  --muted-foreground: #56685D;
+
+  --accent: #EFE5D7;
+  --accent-foreground: #473C32;
+
+  --destructive: #B83B3B;
+  --destructive-foreground: #FFFFFF;
+
+  --border: #DDDCD3;
+  --input: #EEEDE7;
+  --ring: #245B49;
 
   --font-display: "Inter", ui-sans-serif, system-ui, sans-serif;
   --font-display-serif: "Playfair Display", ui-serif, Georgia, serif;
   --font-arabic: "Amiri", "Scheherazade New", "Noto Naskh Arabic", serif;
 
-
-  --gradient-warm: linear-gradient(135deg, oklch(0.22 0.025 70), oklch(0.30 0.03 70));
-  --gradient-gold: linear-gradient(135deg, var(--primary), var(--primary-glow));
-  --shadow-glow: 0 0 60px -10px color-mix(in oklab, var(--primary) 40%, transparent);
+  --gradient-warm: linear-gradient(135deg, #F7F5EF, #E5EDE3);
+  --gradient-gold: linear-gradient(135deg, #245B49, #3B7961);
+  --shadow-glow: 0 16px 48px -24px rgba(36, 91, 73, 0.20);
 }
 
-/* Emerald & Sand — premium warm balance */
-[data-theme="emerald"] {
-  --background: #faf8f5;
-  --foreground: #064e3b;
-  --card: #fcfaf7;
-  --card-foreground: #064e3b;
-  --popover: #fcfaf7;
-  --popover-foreground: #064e3b;
-  --primary: #0d7a5f;                            /* emerald */
-  --primary-foreground: #faf8f5;
-  --primary-glow: #1a9e7d;
-  --secondary: #9bcfc1;                          /* soft aqua */
-  --secondary-foreground: #064e3b;
-  --muted: #f0ebe3;
-  --muted-foreground: #4a7a6b;
-  --accent: #c9a84c;                             /* gold */
-  --accent-foreground: #064e3b;
-  --border: #e8e2d9;
-  --input: #f2ede5;
-  --ring: #0d7a5f;
-  --gradient-warm: linear-gradient(135deg, #faf8f5, #9bcfc1);
-  --shadow-glow: 0 0 60px -10px color-mix(in oklab, var(--primary) 35%, transparent);
-}
+/* Legacy saved theme values are intentionally left in localStorage.
+   The active product uses one visual theme regardless of old preference. */
 
 @layer base {
   * { border-color: var(--color-border); }
@@ -241,6 +229,42 @@
     box-shadow: 0 0 0 1px color-mix(in oklab, var(--primary) 60%, transparent), 0 2px 6px rgba(0,0,0,0.2);
   }
   .mushaf-page .ayah-translation { color: oklch(0.32 0.04 60); }
+
+  /*
+   * Quran reader: allow each Arabic verse to occupy its natural height.
+   * Avoid arbitrary word breaks and preserve the shaping of Arabic glyphs.
+   */
+  .mushaf-page .quran-verse-arabic {
+    display: block;
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    font-size: clamp(1.65rem, 5.8vw, 2rem);
+    line-height: 2.35;
+    white-space: normal;
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: none;
+    text-align: right;
+    direction: rtl;
+    unicode-bidi: plaintext;
+  }
+
+  .mushaf-page .quran-verse-arabic .word,
+  .mushaf-page .quran-verse-arabic .word-active {
+    white-space: normal;
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: none;
+  }
+
+  .mushaf-page .ayah-translation {
+    height: auto;
+    overflow-wrap: break-word;
+    word-break: normal;
+    hyphens: none;
+  }
+
 
   /* Per-word recital highlight */
   .mushaf-page .word { transition: color 0.15s ease, background-color 0.15s ease; }

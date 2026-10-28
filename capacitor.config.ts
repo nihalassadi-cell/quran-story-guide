@@ -11,11 +11,7 @@ import type { CapacitorConfig } from "@capacitor/cli";
 const config: CapacitorConfig = {
   appId: "app.lovable.quranstoryguide",
   appName: "Noor-The Quran",
-  webDir: "public",
-  server: {
-    url: "https://quran-story-guide.lovable.app",
-    cleartext: false,
-  },
+  webDir: "android-client/dist-android",
   ios: {
     contentInset: "always",
   },

@@ -9,18 +9,31 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
-import { Route as IndexRouteImport } from './routes/index'
-import { Route as PrivacyRouteImport } from './routes/privacy'
+import { Route as TodayRouteImport } from './routes/today'
 import { Route as TermsRouteImport } from './routes/terms'
+import { Route as StoriesRouteImport } from './routes/stories'
+import { Route as SettingsRouteImport } from './routes/settings'
+import { Route as QuranRouteImport } from './routes/quran'
+import { Route as PrivacyRouteImport } from './routes/privacy'
+import { Route as LibraryRouteImport } from './routes/library'
+import { Route as JourneyRouteImport } from './routes/journey'
+import { Route as ExploreRouteImport } from './routes/explore'
+import { Route as DhikrRouteImport } from './routes/dhikr'
+import { Route as CalendarRouteImport } from './routes/calendar'
+import { Route as AuthRouteImport } from './routes/auth'
+import { Route as AnimateRouteImport } from './routes/animate'
+import { Route as IndexRouteImport } from './routes/index'
+import { Route as SurahNumberRouteImport } from './routes/surah.$number'
+import { Route as StoryIdRouteImport } from './routes/story.$id'
+import { Route as MoodIdRouteImport } from './routes/mood.$id'
+import { Route as ApiTtsRouteImport } from './routes/api/tts'
+import { Route as ApiTranslateRouteImport } from './routes/api/translate'
+import { Route as ApiPublicKalimaTtsHashRouteImport } from './routes/api/public/kalima-tts.$hash'
+import { Route as ApiPublicQuranAudioReciterAyahRouteImport } from './routes/api/public/quran-audio.$reciter.$ayah'
 
-const IndexRoute = IndexRouteImport.update({
-  id: '/',
-  path: '/',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const PrivacyRoute = PrivacyRouteImport.update({
-  id: '/privacy',
-  path: '/privacy',
+const TodayRoute = TodayRouteImport.update({
+  id: '/today',
+  path: '/today',
   getParentRoute: () => rootRouteImport,
 } as any)
 const TermsRoute = TermsRouteImport.update({
@@ -28,51 +41,276 @@ const TermsRoute = TermsRouteImport.update({
   path: '/terms',
   getParentRoute: () => rootRouteImport,
 } as any)
+const StoriesRoute = StoriesRouteImport.update({
+  id: '/stories',
+  path: '/stories',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SettingsRoute = SettingsRouteImport.update({
+  id: '/settings',
+  path: '/settings',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const QuranRoute = QuranRouteImport.update({
+  id: '/quran',
+  path: '/quran',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PrivacyRoute = PrivacyRouteImport.update({
+  id: '/privacy',
+  path: '/privacy',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LibraryRoute = LibraryRouteImport.update({
+  id: '/library',
+  path: '/library',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const JourneyRoute = JourneyRouteImport.update({
+  id: '/journey',
+  path: '/journey',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ExploreRoute = ExploreRouteImport.update({
+  id: '/explore',
+  path: '/explore',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DhikrRoute = DhikrRouteImport.update({
+  id: '/dhikr',
+  path: '/dhikr',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CalendarRoute = CalendarRouteImport.update({
+  id: '/calendar',
+  path: '/calendar',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AuthRoute = AuthRouteImport.update({
+  id: '/auth',
+  path: '/auth',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AnimateRoute = AnimateRouteImport.update({
+  id: '/animate',
+  path: '/animate',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const IndexRoute = IndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SurahNumberRoute = SurahNumberRouteImport.update({
+  id: '/surah/$number',
+  path: '/surah/$number',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const StoryIdRoute = StoryIdRouteImport.update({
+  id: '/story/$id',
+  path: '/story/$id',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MoodIdRoute = MoodIdRouteImport.update({
+  id: '/mood/$id',
+  path: '/mood/$id',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiTtsRoute = ApiTtsRouteImport.update({
+  id: '/api/tts',
+  path: '/api/tts',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiTranslateRoute = ApiTranslateRouteImport.update({
+  id: '/api/translate',
+  path: '/api/translate',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiPublicKalimaTtsHashRoute = ApiPublicKalimaTtsHashRouteImport.update({
+  id: '/api/public/kalima-tts/$hash',
+  path: '/api/public/kalima-tts/$hash',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiPublicQuranAudioReciterAyahRoute =
+  ApiPublicQuranAudioReciterAyahRouteImport.update({
+    id: '/api/public/quran-audio/$reciter/$ayah',
+    path: '/api/public/quran-audio/$reciter/$ayah',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/animate': typeof AnimateRoute
+  '/auth': typeof AuthRoute
+  '/calendar': typeof CalendarRoute
+  '/dhikr': typeof DhikrRoute
+  '/explore': typeof ExploreRoute
+  '/journey': typeof JourneyRoute
+  '/library': typeof LibraryRoute
   '/privacy': typeof PrivacyRoute
+  '/quran': typeof QuranRoute
+  '/settings': typeof SettingsRoute
+  '/stories': typeof StoriesRoute
   '/terms': typeof TermsRoute
+  '/today': typeof TodayRoute
+  '/api/translate': typeof ApiTranslateRoute
+  '/api/tts': typeof ApiTtsRoute
+  '/mood/$id': typeof MoodIdRoute
+  '/story/$id': typeof StoryIdRoute
+  '/surah/$number': typeof SurahNumberRoute
+  '/api/public/kalima-tts/$hash': typeof ApiPublicKalimaTtsHashRoute
+  '/api/public/quran-audio/$reciter/$ayah': typeof ApiPublicQuranAudioReciterAyahRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/animate': typeof AnimateRoute
+  '/auth': typeof AuthRoute
+  '/calendar': typeof CalendarRoute
+  '/dhikr': typeof DhikrRoute
+  '/explore': typeof ExploreRoute
+  '/journey': typeof JourneyRoute
+  '/library': typeof LibraryRoute
   '/privacy': typeof PrivacyRoute
+  '/quran': typeof QuranRoute
+  '/settings': typeof SettingsRoute
+  '/stories': typeof StoriesRoute
   '/terms': typeof TermsRoute
+  '/today': typeof TodayRoute
+  '/api/translate': typeof ApiTranslateRoute
+  '/api/tts': typeof ApiTtsRoute
+  '/mood/$id': typeof MoodIdRoute
+  '/story/$id': typeof StoryIdRoute
+  '/surah/$number': typeof SurahNumberRoute
+  '/api/public/kalima-tts/$hash': typeof ApiPublicKalimaTtsHashRoute
+  '/api/public/quran-audio/$reciter/$ayah': typeof ApiPublicQuranAudioReciterAyahRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/animate': typeof AnimateRoute
+  '/auth': typeof AuthRoute
+  '/calendar': typeof CalendarRoute
+  '/dhikr': typeof DhikrRoute
+  '/explore': typeof ExploreRoute
+  '/journey': typeof JourneyRoute
+  '/library': typeof LibraryRoute
   '/privacy': typeof PrivacyRoute
+  '/quran': typeof QuranRoute
+  '/settings': typeof SettingsRoute
+  '/stories': typeof StoriesRoute
   '/terms': typeof TermsRoute
+  '/today': typeof TodayRoute
+  '/api/translate': typeof ApiTranslateRoute
+  '/api/tts': typeof ApiTtsRoute
+  '/mood/$id': typeof MoodIdRoute
+  '/story/$id': typeof StoryIdRoute
+  '/surah/$number': typeof SurahNumberRoute
+  '/api/public/kalima-tts/$hash': typeof ApiPublicKalimaTtsHashRoute
+  '/api/public/quran-audio/$reciter/$ayah': typeof ApiPublicQuranAudioReciterAyahRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/privacy' | '/terms'
+  fullPaths:
+    | '/'
+    | '/animate'
+    | '/auth'
+    | '/calendar'
+    | '/dhikr'
+    | '/explore'
+    | '/journey'
+    | '/library'
+    | '/privacy'
+    | '/quran'
+    | '/settings'
+    | '/stories'
+    | '/terms'
+    | '/today'
+    | '/api/translate'
+    | '/api/tts'
+    | '/mood/$id'
+    | '/story/$id'
+    | '/surah/$number'
+    | '/api/public/kalima-tts/$hash'
+    | '/api/public/quran-audio/$reciter/$ayah'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/privacy' | '/terms'
-  id: '__root__' | '/' | '/privacy' | '/terms'
+  to:
+    | '/'
+    | '/animate'
+    | '/auth'
+    | '/calendar'
+    | '/dhikr'
+    | '/explore'
+    | '/journey'
+    | '/library'
+    | '/privacy'
+    | '/quran'
+    | '/settings'
+    | '/stories'
+    | '/terms'
+    | '/today'
+    | '/api/translate'
+    | '/api/tts'
+    | '/mood/$id'
+    | '/story/$id'
+    | '/surah/$number'
+    | '/api/public/kalima-tts/$hash'
+    | '/api/public/quran-audio/$reciter/$ayah'
+  id:
+    | '__root__'
+    | '/'
+    | '/animate'
+    | '/auth'
+    | '/calendar'
+    | '/dhikr'
+    | '/explore'
+    | '/journey'
+    | '/library'
+    | '/privacy'
+    | '/quran'
+    | '/settings'
+    | '/stories'
+    | '/terms'
+    | '/today'
+    | '/api/translate'
+    | '/api/tts'
+    | '/mood/$id'
+    | '/story/$id'
+    | '/surah/$number'
+    | '/api/public/kalima-tts/$hash'
+    | '/api/public/quran-audio/$reciter/$ayah'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AnimateRoute: typeof AnimateRoute
+  AuthRoute: typeof AuthRoute
+  CalendarRoute: typeof CalendarRoute
+  DhikrRoute: typeof DhikrRoute
+  ExploreRoute: typeof ExploreRoute
+  JourneyRoute: typeof JourneyRoute
+  LibraryRoute: typeof LibraryRoute
   PrivacyRoute: typeof PrivacyRoute
+  QuranRoute: typeof QuranRoute
+  SettingsRoute: typeof SettingsRoute
+  StoriesRoute: typeof StoriesRoute
   TermsRoute: typeof TermsRoute
+  TodayRoute: typeof TodayRoute
+  ApiTranslateRoute: typeof ApiTranslateRoute
+  ApiTtsRoute: typeof ApiTtsRoute
+  MoodIdRoute: typeof MoodIdRoute
+  StoryIdRoute: typeof StoryIdRoute
+  SurahNumberRoute: typeof SurahNumberRoute
+  ApiPublicKalimaTtsHashRoute: typeof ApiPublicKalimaTtsHashRoute
+  ApiPublicQuranAudioReciterAyahRoute: typeof ApiPublicQuranAudioReciterAyahRoute
 }
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
-    '/': {
-      id: '/'
-      path: '/'
-      fullPath: '/'
-      preLoaderRoute: typeof IndexRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/privacy': {
-      id: '/privacy'
-      path: '/privacy'
-      fullPath: '/privacy'
-      preLoaderRoute: typeof PrivacyRouteImport
+    '/today': {
+      id: '/today'
+      path: '/today'
+      fullPath: '/today'
+      preLoaderRoute: typeof TodayRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/terms': {
@@ -82,13 +320,164 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TermsRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/stories': {
+      id: '/stories'
+      path: '/stories'
+      fullPath: '/stories'
+      preLoaderRoute: typeof StoriesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/settings': {
+      id: '/settings'
+      path: '/settings'
+      fullPath: '/settings'
+      preLoaderRoute: typeof SettingsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/quran': {
+      id: '/quran'
+      path: '/quran'
+      fullPath: '/quran'
+      preLoaderRoute: typeof QuranRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/privacy': {
+      id: '/privacy'
+      path: '/privacy'
+      fullPath: '/privacy'
+      preLoaderRoute: typeof PrivacyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/library': {
+      id: '/library'
+      path: '/library'
+      fullPath: '/library'
+      preLoaderRoute: typeof LibraryRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/journey': {
+      id: '/journey'
+      path: '/journey'
+      fullPath: '/journey'
+      preLoaderRoute: typeof JourneyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/explore': {
+      id: '/explore'
+      path: '/explore'
+      fullPath: '/explore'
+      preLoaderRoute: typeof ExploreRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/dhikr': {
+      id: '/dhikr'
+      path: '/dhikr'
+      fullPath: '/dhikr'
+      preLoaderRoute: typeof DhikrRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/calendar': {
+      id: '/calendar'
+      path: '/calendar'
+      fullPath: '/calendar'
+      preLoaderRoute: typeof CalendarRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/auth': {
+      id: '/auth'
+      path: '/auth'
+      fullPath: '/auth'
+      preLoaderRoute: typeof AuthRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/animate': {
+      id: '/animate'
+      path: '/animate'
+      fullPath: '/animate'
+      preLoaderRoute: typeof AnimateRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/': {
+      id: '/'
+      path: '/'
+      fullPath: '/'
+      preLoaderRoute: typeof IndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/surah/$number': {
+      id: '/surah/$number'
+      path: '/surah/$number'
+      fullPath: '/surah/$number'
+      preLoaderRoute: typeof SurahNumberRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/story/$id': {
+      id: '/story/$id'
+      path: '/story/$id'
+      fullPath: '/story/$id'
+      preLoaderRoute: typeof StoryIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/mood/$id': {
+      id: '/mood/$id'
+      path: '/mood/$id'
+      fullPath: '/mood/$id'
+      preLoaderRoute: typeof MoodIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/tts': {
+      id: '/api/tts'
+      path: '/api/tts'
+      fullPath: '/api/tts'
+      preLoaderRoute: typeof ApiTtsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/translate': {
+      id: '/api/translate'
+      path: '/api/translate'
+      fullPath: '/api/translate'
+      preLoaderRoute: typeof ApiTranslateRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/public/kalima-tts/$hash': {
+      id: '/api/public/kalima-tts/$hash'
+      path: '/api/public/kalima-tts/$hash'
+      fullPath: '/api/public/kalima-tts/$hash'
+      preLoaderRoute: typeof ApiPublicKalimaTtsHashRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/public/quran-audio/$reciter/$ayah': {
+      id: '/api/public/quran-audio/$reciter/$ayah'
+      path: '/api/public/quran-audio/$reciter/$ayah'
+      fullPath: '/api/public/quran-audio/$reciter/$ayah'
+      preLoaderRoute: typeof ApiPublicQuranAudioReciterAyahRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AnimateRoute: AnimateRoute,
+  AuthRoute: AuthRoute,
+  CalendarRoute: CalendarRoute,
+  DhikrRoute: DhikrRoute,
+  ExploreRoute: ExploreRoute,
+  JourneyRoute: JourneyRoute,
+  LibraryRoute: LibraryRoute,
   PrivacyRoute: PrivacyRoute,
+  QuranRoute: QuranRoute,
+  SettingsRoute: SettingsRoute,
+  StoriesRoute: StoriesRoute,
   TermsRoute: TermsRoute,
+  TodayRoute: TodayRoute,
+  ApiTranslateRoute: ApiTranslateRoute,
+  ApiTtsRoute: ApiTtsRoute,
+  MoodIdRoute: MoodIdRoute,
+  StoryIdRoute: StoryIdRoute,
+  SurahNumberRoute: SurahNumberRoute,
+  ApiPublicKalimaTtsHashRoute: ApiPublicKalimaTtsHashRoute,
+  ApiPublicQuranAudioReciterAyahRoute: ApiPublicQuranAudioReciterAyahRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

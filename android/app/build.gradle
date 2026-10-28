@@ -8,8 +8,8 @@ android {
         applicationId "app.lovable.quranstoryguide"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
-        versionCode 4
-        versionName "1.2"
+        versionCode 10
+        versionName "2.1"
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
         aaptOptions {
              // Files and dirs to omit from the packaged assets dir, modified to accommodate modern web apps.
@@ -17,8 +17,27 @@ android {
             ignoreAssetsPattern = '!.svn:!.git:!.ds_store:!*.scc:.*:!CVS:!thumbs.db:!picasa.ini:!*~'
         }
     }
-    buildTypes {
+    signingConfigs {
         release {
+            def storePath = System.getenv("NOOR_UPLOAD_STORE_FILE")
+            def uploadStoreSecret = System.getenv("NOOR_UPLOAD_STORE_PASSWORD")
+            def uploadKeySecret = System.getenv("NOOR_UPLOAD_KEY_PASSWORD")
+
+            if (storePath && uploadStoreSecret && uploadKeySecret) {
+                storeFile file(storePath)
+                storePassword uploadStoreSecret
+                keyAlias "noor"
+                keyPassword uploadKeySecret
+            }
+        }
+    }
+    buildTypes {
+        debug {
+            applicationIdSuffix ".beta"
+            versionNameSuffix "-beta"
+        }
+        release {
+            signingConfig signingConfigs.release
             minifyEnabled false
             proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
         }
@@ -50,12 +69,6 @@ dependencies {
 
 apply from: 'capacitor.build.gradle'
 
-try {
-    def servicesJSON = file('google-services.json')
-    if (servicesJSON.text) {
-        apply plugin: 'com.google.gms.google-services'
-    }
-} catch(Exception e) {
-    logger.info("google-services.json not found, google-services plugin not applied. Push Notifications won't work")
-}
+// Firebase contains separate production and Beta Android registrations.
+// Google Services selects the matching client for each build variant.
 apply plugin: 'com.google.gms.google-services'

@@ -1,0 +1,17 @@
+{
+  "functions": {
+    "source": "functions",
+    "codebase": "noor-narration"
+  },
+  "emulators": {
+    "functions": {
+      "port": 5001
+    },
+    "storage": {
+      "port": 9199
+    },
+    "ui": {
+      "enabled": true
+    }
+  }
+}

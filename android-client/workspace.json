@@ -1,0 +1,9 @@
+{
+  "name": "noor-android-client",
+  "purpose": "Self-contained Capacitor Android application",
+  "entry": "android-client/main.tsx",
+  "build_output": "dist-android",
+  "production_deployment": false,
+  "server_runtime": false,
+  "existing_web_build_preserved": true
+}

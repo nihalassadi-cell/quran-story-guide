@@ -1,0 +1,1028 @@
+[
+  {
+    "number": 1,
+    "name_ar": "سُورَةُ ٱلْفَاتِحَةِ",
+    "name_translit": "Al-Faatiha",
+    "name_en": "The Opening",
+    "verse_count": 7,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 2,
+    "name_ar": "سُورَةُ البَقَرَةِ",
+    "name_translit": "Al-Baqara",
+    "name_en": "The Cow",
+    "verse_count": 286,
+    "revelation_place": "Medinan",
+    "is_animated": false
+  },
+  {
+    "number": 3,
+    "name_ar": "سُورَةُ آلِ عِمۡرَانَ",
+    "name_translit": "Aal-i-Imraan",
+    "name_en": "The Family of Imraan",
+    "verse_count": 200,
+    "revelation_place": "Medinan",
+    "is_animated": false
+  },
+  {
+    "number": 4,
+    "name_ar": "سُورَةُ النِّسَاءِ",
+    "name_translit": "An-Nisaa",
+    "name_en": "The Women",
+    "verse_count": 176,
+    "revelation_place": "Medinan",
+    "is_animated": false
+  },
+  {
+    "number": 5,
+    "name_ar": "سُورَةُ المَائـِدَةِ",
+    "name_translit": "Al-Maaida",
+    "name_en": "The Table",
+    "verse_count": 120,
+    "revelation_place": "Medinan",
+    "is_animated": false
+  },
+  {
+    "number": 6,
+    "name_ar": "سُورَةُ الأَنۡعَامِ",
+    "name_translit": "Al-An'aam",
+    "name_en": "The Cattle",
+    "verse_count": 165,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 7,
+    "name_ar": "سُورَةُ الأَعۡرَافِ",
+    "name_translit": "Al-A'raaf",
+    "name_en": "The Heights",
+    "verse_count": 206,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 8,
+    "name_ar": "سُورَةُ الأَنفَالِ",
+    "name_translit": "Al-Anfaal",
+    "name_en": "The Spoils of War",
+    "verse_count": 75,
+    "revelation_place": "Medinan",
+    "is_animated": false
+  },
+  {
+    "number": 9,
+    "name_ar": "سُورَةُ التَّوۡبَةِ",
+    "name_translit": "At-Tawba",
+    "name_en": "The Repentance",
+    "verse_count": 129,
+    "revelation_place": "Medinan",
+    "is_animated": false
+  },
+  {
+    "number": 10,
+    "name_ar": "سُورَةُ يُونُسَ",
+    "name_translit": "Yunus",
+    "name_en": "Jonas",
+    "verse_count": 109,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 11,
+    "name_ar": "سُورَةُ هُودٍ",
+    "name_translit": "Hud",
+    "name_en": "Hud",
+    "verse_count": 123,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 12,
+    "name_ar": "سُورَةُ يُوسُفَ",
+    "name_translit": "Yusuf",
+    "name_en": "Joseph",
+    "verse_count": 111,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 13,
+    "name_ar": "سُورَةُ الرَّعۡدِ",
+    "name_translit": "Ar-Ra'd",
+    "name_en": "The Thunder",
+    "verse_count": 43,
+    "revelation_place": "Medinan",
+    "is_animated": false
+  },
+  {
+    "number": 14,
+    "name_ar": "سُورَةُ إِبۡرَاهِيمَ",
+    "name_translit": "Ibrahim",
+    "name_en": "Abraham",
+    "verse_count": 52,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 15,
+    "name_ar": "سُورَةُ الحِجۡرِ",
+    "name_translit": "Al-Hijr",
+    "name_en": "The Rock",
+    "verse_count": 99,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 16,
+    "name_ar": "سُورَةُ النَّحۡلِ",
+    "name_translit": "An-Nahl",
+    "name_en": "The Bee",
+    "verse_count": 128,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 17,
+    "name_ar": "سُورَةُ الإِسۡرَاءِ",
+    "name_translit": "Al-Israa",
+    "name_en": "The Night Journey",
+    "verse_count": 111,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 18,
+    "name_ar": "سُورَةُ الكَهۡفِ",
+    "name_translit": "Al-Kahf",
+    "name_en": "The Cave",
+    "verse_count": 110,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 19,
+    "name_ar": "سُورَةُ مَرۡيَمَ",
+    "name_translit": "Maryam",
+    "name_en": "Mary",
+    "verse_count": 98,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 20,
+    "name_ar": "سُورَةُ طه",
+    "name_translit": "Taa-Haa",
+    "name_en": "Taa-Haa",
+    "verse_count": 135,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 21,
+    "name_ar": "سُورَةُ الأَنبِيَاءِ",
+    "name_translit": "Al-Anbiyaa",
+    "name_en": "The Prophets",
+    "verse_count": 112,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 22,
+    "name_ar": "سُورَةُ الحَجِّ",
+    "name_translit": "Al-Hajj",
+    "name_en": "The Pilgrimage",
+    "verse_count": 78,
+    "revelation_place": "Medinan",
+    "is_animated": false
+  },
+  {
+    "number": 23,
+    "name_ar": "سُورَةُ المُؤۡمِنُونَ",
+    "name_translit": "Al-Muminoon",
+    "name_en": "The Believers",
+    "verse_count": 118,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 24,
+    "name_ar": "سُورَةُ النُّورِ",
+    "name_translit": "An-Noor",
+    "name_en": "The Light",
+    "verse_count": 64,
+    "revelation_place": "Medinan",
+    "is_animated": false
+  },
+  {
+    "number": 25,
+    "name_ar": "سُورَةُ الفُرۡقَانِ",
+    "name_translit": "Al-Furqaan",
+    "name_en": "The Criterion",
+    "verse_count": 77,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 26,
+    "name_ar": "سُورَةُ الشُّعَرَاءِ",
+    "name_translit": "Ash-Shu'araa",
+    "name_en": "The Poets",
+    "verse_count": 227,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 27,
+    "name_ar": "سُورَةُ النَّمۡلِ",
+    "name_translit": "An-Naml",
+    "name_en": "The Ant",
+    "verse_count": 93,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 28,
+    "name_ar": "سُورَةُ القَصَصِ",
+    "name_translit": "Al-Qasas",
+    "name_en": "The Stories",
+    "verse_count": 88,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 29,
+    "name_ar": "سُورَةُ العَنكَبُوتِ",
+    "name_translit": "Al-Ankaboot",
+    "name_en": "The Spider",
+    "verse_count": 69,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 30,
+    "name_ar": "سُورَةُ الرُّومِ",
+    "name_translit": "Ar-Room",
+    "name_en": "The Romans",
+    "verse_count": 60,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 31,
+    "name_ar": "سُورَةُ لُقۡمَانَ",
+    "name_translit": "Luqman",
+    "name_en": "Luqman",
+    "verse_count": 34,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 32,
+    "name_ar": "سُورَةُ السَّجۡدَةِ",
+    "name_translit": "As-Sajda",
+    "name_en": "The Prostration",
+    "verse_count": 30,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 33,
+    "name_ar": "سُورَةُ الأَحۡزَابِ",
+    "name_translit": "Al-Ahzaab",
+    "name_en": "The Clans",
+    "verse_count": 73,
+    "revelation_place": "Medinan",
+    "is_animated": false
+  },
+  {
+    "number": 34,
+    "name_ar": "سُورَةُ سَبَإٍ",
+    "name_translit": "Saba",
+    "name_en": "Sheba",
+    "verse_count": 54,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 35,
+    "name_ar": "سُورَةُ فَاطِرٍ",
+    "name_translit": "Faatir",
+    "name_en": "The Originator",
+    "verse_count": 45,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 36,
+    "name_ar": "سُورَةُ يسٓ",
+    "name_translit": "Yaseen",
+    "name_en": "Yaseen",
+    "verse_count": 83,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 37,
+    "name_ar": "سُورَةُ الصَّافَّاتِ",
+    "name_translit": "As-Saaffaat",
+    "name_en": "Those drawn up in Ranks",
+    "verse_count": 182,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 38,
+    "name_ar": "سُورَةُ صٓ",
+    "name_translit": "Saad",
+    "name_en": "The letter Saad",
+    "verse_count": 88,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 39,
+    "name_ar": "سُورَةُ الزُّمَرِ",
+    "name_translit": "Az-Zumar",
+    "name_en": "The Groups",
+    "verse_count": 75,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 40,
+    "name_ar": "سُورَةُ غَافِرٍ",
+    "name_translit": "Ghafir",
+    "name_en": "The Forgiver",
+    "verse_count": 85,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 41,
+    "name_ar": "سُورَةُ فُصِّلَتۡ",
+    "name_translit": "Fussilat",
+    "name_en": "Explained in detail",
+    "verse_count": 54,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 42,
+    "name_ar": "سُورَةُ الشُّورَىٰ",
+    "name_translit": "Ash-Shura",
+    "name_en": "Consultation",
+    "verse_count": 53,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 43,
+    "name_ar": "سُورَةُ الزُّخۡرُفِ",
+    "name_translit": "Az-Zukhruf",
+    "name_en": "Ornaments of gold",
+    "verse_count": 89,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 44,
+    "name_ar": "سُورَةُ الدُّخَانِ",
+    "name_translit": "Ad-Dukhaan",
+    "name_en": "The Smoke",
+    "verse_count": 59,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 45,
+    "name_ar": "سُورَةُ الجَاثِيَةِ",
+    "name_translit": "Al-Jaathiya",
+    "name_en": "Crouching",
+    "verse_count": 37,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 46,
+    "name_ar": "سُورَةُ الأَحۡقَافِ",
+    "name_translit": "Al-Ahqaf",
+    "name_en": "The Dunes",
+    "verse_count": 35,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 47,
+    "name_ar": "سُورَةُ مُحَمَّدٍ",
+    "name_translit": "Muhammad",
+    "name_en": "Muhammad",
+    "verse_count": 38,
+    "revelation_place": "Medinan",
+    "is_animated": false
+  },
+  {
+    "number": 48,
+    "name_ar": "سُورَةُ الفَتۡحِ",
+    "name_translit": "Al-Fath",
+    "name_en": "The Victory",
+    "verse_count": 29,
+    "revelation_place": "Medinan",
+    "is_animated": false
+  },
+  {
+    "number": 49,
+    "name_ar": "سُورَةُ الحُجُرَاتِ",
+    "name_translit": "Al-Hujuraat",
+    "name_en": "The Inner Apartments",
+    "verse_count": 18,
+    "revelation_place": "Medinan",
+    "is_animated": false
+  },
+  {
+    "number": 50,
+    "name_ar": "سُورَةُ قٓ",
+    "name_translit": "Qaaf",
+    "name_en": "The letter Qaaf",
+    "verse_count": 45,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 51,
+    "name_ar": "سُورَةُ الذَّارِيَاتِ",
+    "name_translit": "Adh-Dhaariyat",
+    "name_en": "The Winnowing Winds",
+    "verse_count": 60,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 52,
+    "name_ar": "سُورَةُ الطُّورِ",
+    "name_translit": "At-Tur",
+    "name_en": "The Mount",
+    "verse_count": 49,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 53,
+    "name_ar": "سُورَةُ النَّجۡمِ",
+    "name_translit": "An-Najm",
+    "name_en": "The Star",
+    "verse_count": 62,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 54,
+    "name_ar": "سُورَةُ القَمَرِ",
+    "name_translit": "Al-Qamar",
+    "name_en": "The Moon",
+    "verse_count": 55,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 55,
+    "name_ar": "سُورَةُ الرَّحۡمَٰن",
+    "name_translit": "Ar-Rahmaan",
+    "name_en": "The Beneficent",
+    "verse_count": 78,
+    "revelation_place": "Medinan",
+    "is_animated": false
+  },
+  {
+    "number": 56,
+    "name_ar": "سُورَةُ الوَاقِعَةِ",
+    "name_translit": "Al-Waaqia",
+    "name_en": "The Inevitable",
+    "verse_count": 96,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 57,
+    "name_ar": "سُورَةُ الحَدِيدِ",
+    "name_translit": "Al-Hadid",
+    "name_en": "The Iron",
+    "verse_count": 29,
+    "revelation_place": "Medinan",
+    "is_animated": false
+  },
+  {
+    "number": 58,
+    "name_ar": "سُورَةُ المُجَادلَةِ",
+    "name_translit": "Al-Mujaadila",
+    "name_en": "The Pleading Woman",
+    "verse_count": 22,
+    "revelation_place": "Medinan",
+    "is_animated": false
+  },
+  {
+    "number": 59,
+    "name_ar": "سُورَةُ الحَشۡرِ",
+    "name_translit": "Al-Hashr",
+    "name_en": "The Exile",
+    "verse_count": 24,
+    "revelation_place": "Medinan",
+    "is_animated": false
+  },
+  {
+    "number": 60,
+    "name_ar": "سُورَةُ المُمۡتَحنَةِ",
+    "name_translit": "Al-Mumtahana",
+    "name_en": "She that is to be examined",
+    "verse_count": 13,
+    "revelation_place": "Medinan",
+    "is_animated": false
+  },
+  {
+    "number": 61,
+    "name_ar": "سُورَةُ الصَّفِّ",
+    "name_translit": "As-Saff",
+    "name_en": "The Ranks",
+    "verse_count": 14,
+    "revelation_place": "Medinan",
+    "is_animated": false
+  },
+  {
+    "number": 62,
+    "name_ar": "سُورَةُ الجُمُعَةِ",
+    "name_translit": "Al-Jumu'a",
+    "name_en": "Friday",
+    "verse_count": 11,
+    "revelation_place": "Medinan",
+    "is_animated": false
+  },
+  {
+    "number": 63,
+    "name_ar": "سُورَةُ المُنَافِقُونَ",
+    "name_translit": "Al-Munaafiqoon",
+    "name_en": "The Hypocrites",
+    "verse_count": 11,
+    "revelation_place": "Medinan",
+    "is_animated": false
+  },
+  {
+    "number": 64,
+    "name_ar": "سُورَةُ التَّغَابُنِ",
+    "name_translit": "At-Taghaabun",
+    "name_en": "Mutual Disillusion",
+    "verse_count": 18,
+    "revelation_place": "Medinan",
+    "is_animated": false
+  },
+  {
+    "number": 65,
+    "name_ar": "سُورَةُ الطَّلَاقِ",
+    "name_translit": "At-Talaaq",
+    "name_en": "Divorce",
+    "verse_count": 12,
+    "revelation_place": "Medinan",
+    "is_animated": false
+  },
+  {
+    "number": 66,
+    "name_ar": "سُورَةُ التَّحۡرِيمِ",
+    "name_translit": "At-Tahrim",
+    "name_en": "The Prohibition",
+    "verse_count": 12,
+    "revelation_place": "Medinan",
+    "is_animated": false
+  },
+  {
+    "number": 67,
+    "name_ar": "سُورَةُ المُلۡكِ",
+    "name_translit": "Al-Mulk",
+    "name_en": "The Sovereignty",
+    "verse_count": 30,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 68,
+    "name_ar": "سُورَةُ القَلَمِ",
+    "name_translit": "Al-Qalam",
+    "name_en": "The Pen",
+    "verse_count": 52,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 69,
+    "name_ar": "سُورَةُ الحَاقَّةِ",
+    "name_translit": "Al-Haaqqa",
+    "name_en": "The Reality",
+    "verse_count": 52,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 70,
+    "name_ar": "سُورَةُ المَعَارِجِ",
+    "name_translit": "Al-Ma'aarij",
+    "name_en": "The Ascending Stairways",
+    "verse_count": 44,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 71,
+    "name_ar": "سُورَةُ نُوحٍ",
+    "name_translit": "Nooh",
+    "name_en": "Noah",
+    "verse_count": 28,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 72,
+    "name_ar": "سُورَةُ الجِنِّ",
+    "name_translit": "Al-Jinn",
+    "name_en": "The Jinn",
+    "verse_count": 28,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 73,
+    "name_ar": "سُورَةُ المُزَّمِّلِ",
+    "name_translit": "Al-Muzzammil",
+    "name_en": "The Enshrouded One",
+    "verse_count": 20,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 74,
+    "name_ar": "سُورَةُ المُدَّثِّرِ",
+    "name_translit": "Al-Muddaththir",
+    "name_en": "The Cloaked One",
+    "verse_count": 56,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 75,
+    "name_ar": "سُورَةُ القِيَامَةِ",
+    "name_translit": "Al-Qiyaama",
+    "name_en": "The Resurrection",
+    "verse_count": 40,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 76,
+    "name_ar": "سُورَةُ الإِنسَانِ",
+    "name_translit": "Al-Insaan",
+    "name_en": "Man",
+    "verse_count": 31,
+    "revelation_place": "Medinan",
+    "is_animated": false
+  },
+  {
+    "number": 77,
+    "name_ar": "سُورَةُ المُرۡسَلَاتِ",
+    "name_translit": "Al-Mursalaat",
+    "name_en": "The Emissaries",
+    "verse_count": 50,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 78,
+    "name_ar": "سُورَةُ النَّبَإِ",
+    "name_translit": "An-Naba",
+    "name_en": "The Announcement",
+    "verse_count": 40,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 79,
+    "name_ar": "سُورَةُ النَّازِعَاتِ",
+    "name_translit": "An-Naazi'aat",
+    "name_en": "Those who drag forth",
+    "verse_count": 46,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 80,
+    "name_ar": "سُورَةُ عَبَسَ",
+    "name_translit": "Abasa",
+    "name_en": "He frowned",
+    "verse_count": 42,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 81,
+    "name_ar": "سُورَةُ التَّكۡوِيرِ",
+    "name_translit": "At-Takwir",
+    "name_en": "The Overthrowing",
+    "verse_count": 29,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 82,
+    "name_ar": "سُورَةُ الانفِطَارِ",
+    "name_translit": "Al-Infitaar",
+    "name_en": "The Cleaving",
+    "verse_count": 19,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 83,
+    "name_ar": "سُورَةُ المُطَفِّفِينَ",
+    "name_translit": "Al-Mutaffifin",
+    "name_en": "Defrauding",
+    "verse_count": 36,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 84,
+    "name_ar": "سُورَةُ الانشِقَاقِ",
+    "name_translit": "Al-Inshiqaaq",
+    "name_en": "The Splitting Open",
+    "verse_count": 25,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 85,
+    "name_ar": "سُورَةُ البُرُوجِ",
+    "name_translit": "Al-Burooj",
+    "name_en": "The Constellations",
+    "verse_count": 22,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 86,
+    "name_ar": "سُورَةُ الطَّارِقِ",
+    "name_translit": "At-Taariq",
+    "name_en": "The Morning Star",
+    "verse_count": 17,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 87,
+    "name_ar": "سُورَةُ الأَعۡلَىٰ",
+    "name_translit": "Al-A'laa",
+    "name_en": "The Most High",
+    "verse_count": 19,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 88,
+    "name_ar": "سُورَةُ الغَاشِيَةِ",
+    "name_translit": "Al-Ghaashiya",
+    "name_en": "The Overwhelming",
+    "verse_count": 26,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 89,
+    "name_ar": "سُورَةُ الفَجۡرِ",
+    "name_translit": "Al-Fajr",
+    "name_en": "The Dawn",
+    "verse_count": 30,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 90,
+    "name_ar": "سُورَةُ البَلَدِ",
+    "name_translit": "Al-Balad",
+    "name_en": "The City",
+    "verse_count": 20,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 91,
+    "name_ar": "سُورَةُ الشَّمۡسِ",
+    "name_translit": "Ash-Shams",
+    "name_en": "The Sun",
+    "verse_count": 15,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 92,
+    "name_ar": "سُورَةُ اللَّيۡلِ",
+    "name_translit": "Al-Lail",
+    "name_en": "The Night",
+    "verse_count": 21,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 93,
+    "name_ar": "سُورَةُ الضُّحَىٰ",
+    "name_translit": "Ad-Dhuhaa",
+    "name_en": "The Morning Hours",
+    "verse_count": 11,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 94,
+    "name_ar": "سُورَةُ الشَّرۡحِ",
+    "name_translit": "Ash-Sharh",
+    "name_en": "The Consolation",
+    "verse_count": 8,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 95,
+    "name_ar": "سُورَةُ التِّينِ",
+    "name_translit": "At-Tin",
+    "name_en": "The Fig",
+    "verse_count": 8,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 96,
+    "name_ar": "سُورَةُ العَلَقِ",
+    "name_translit": "Al-Alaq",
+    "name_en": "The Clot",
+    "verse_count": 19,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 97,
+    "name_ar": "سُورَةُ القَدۡرِ",
+    "name_translit": "Al-Qadr",
+    "name_en": "The Power, Fate",
+    "verse_count": 5,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 98,
+    "name_ar": "سُورَةُ البَيِّنَةِ",
+    "name_translit": "Al-Bayyina",
+    "name_en": "The Evidence",
+    "verse_count": 8,
+    "revelation_place": "Medinan",
+    "is_animated": false
+  },
+  {
+    "number": 99,
+    "name_ar": "سُورَةُ الزَّلۡزَلَةِ",
+    "name_translit": "Az-Zalzala",
+    "name_en": "The Earthquake",
+    "verse_count": 8,
+    "revelation_place": "Medinan",
+    "is_animated": false
+  },
+  {
+    "number": 100,
+    "name_ar": "سُورَةُ العَادِيَاتِ",
+    "name_translit": "Al-Aadiyaat",
+    "name_en": "The Chargers",
+    "verse_count": 11,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 101,
+    "name_ar": "سُورَةُ القَارِعَةِ",
+    "name_translit": "Al-Qaari'a",
+    "name_en": "The Calamity",
+    "verse_count": 11,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 102,
+    "name_ar": "سُورَةُ التَّكَاثُرِ",
+    "name_translit": "At-Takaathur",
+    "name_en": "Competition",
+    "verse_count": 8,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 103,
+    "name_ar": "سُورَةُ العَصۡرِ",
+    "name_translit": "Al-Asr",
+    "name_en": "The Declining Day, Epoch",
+    "verse_count": 3,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 104,
+    "name_ar": "سُورَةُ الهُمَزَةِ",
+    "name_translit": "Al-Humaza",
+    "name_en": "The Traducer",
+    "verse_count": 9,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 105,
+    "name_ar": "سُورَةُ الفِيلِ",
+    "name_translit": "Al-Fil",
+    "name_en": "The Elephant",
+    "verse_count": 5,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 106,
+    "name_ar": "سُورَةُ قُرَيۡشٍ",
+    "name_translit": "Quraish",
+    "name_en": "Quraysh",
+    "verse_count": 4,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 107,
+    "name_ar": "سُورَةُ المَاعُونِ",
+    "name_translit": "Al-Maa'un",
+    "name_en": "Almsgiving",
+    "verse_count": 7,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 108,
+    "name_ar": "سُورَةُ الكَوۡثَرِ",
+    "name_translit": "Al-Kawthar",
+    "name_en": "Abundance",
+    "verse_count": 3,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 109,
+    "name_ar": "سُورَةُ الكَافِرُونَ",
+    "name_translit": "Al-Kaafiroon",
+    "name_en": "The Disbelievers",
+    "verse_count": 6,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 110,
+    "name_ar": "سُورَةُ النَّصۡرِ",
+    "name_translit": "An-Nasr",
+    "name_en": "Divine Support",
+    "verse_count": 3,
+    "revelation_place": "Medinan",
+    "is_animated": false
+  },
+  {
+    "number": 111,
+    "name_ar": "سُورَةُ المَسَدِ",
+    "name_translit": "Al-Masad",
+    "name_en": "The Palm Fibre",
+    "verse_count": 5,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 112,
+    "name_ar": "سُورَةُ الإِخۡلَاصِ",
+    "name_translit": "Al-Ikhlaas",
+    "name_en": "Sincerity",
+    "verse_count": 4,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 113,
+    "name_ar": "سُورَةُ الفَلَقِ",
+    "name_translit": "Al-Falaq",
+    "name_en": "The Dawn",
+    "verse_count": 5,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  },
+  {
+    "number": 114,
+    "name_ar": "سُورَةُ النَّاسِ",
+    "name_translit": "An-Naas",
+    "name_en": "Mankind",
+    "verse_count": 6,
+    "revelation_place": "Meccan",
+    "is_animated": false
+  }
+]
