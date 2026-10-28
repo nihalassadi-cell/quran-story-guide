@@ -86,3 +86,5 @@ xcuserdata/
 
 # Supabase CLI-generated local metadata
 /supabase/.temp/
+/icon-backups/
+/functions/lib/
