@@ -9,86 +9,32 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
-import { Route as TodayRouteImport } from './routes/today'
-import { Route as TermsRouteImport } from './routes/terms'
-import { Route as StoriesRouteImport } from './routes/stories'
-import { Route as SettingsRouteImport } from './routes/settings'
-import { Route as QuranRouteImport } from './routes/quran'
-import { Route as PrivacyRouteImport } from './routes/privacy'
-import { Route as LibraryRouteImport } from './routes/library'
-import { Route as JourneyRouteImport } from './routes/journey'
-import { Route as ExploreRouteImport } from './routes/explore'
-import { Route as DhikrRouteImport } from './routes/dhikr'
-import { Route as CalendarRouteImport } from './routes/calendar'
-import { Route as AuthRouteImport } from './routes/auth'
-import { Route as AnimateRouteImport } from './routes/animate'
 import { Route as IndexRouteImport } from './routes/index'
-import { Route as SurahNumberRouteImport } from './routes/surah.$number'
-import { Route as StoryIdRouteImport } from './routes/story.$id'
-import { Route as MoodIdRouteImport } from './routes/mood.$id'
-import { Route as ApiTtsRouteImport } from './routes/api/tts'
+import { Route as AnimateRouteImport } from './routes/animate'
+import { Route as AuthRouteImport } from './routes/auth'
+import { Route as CalendarRouteImport } from './routes/calendar'
+import { Route as DhikrRouteImport } from './routes/dhikr'
+import { Route as ExploreRouteImport } from './routes/explore'
+import { Route as JourneyRouteImport } from './routes/journey'
+import { Route as LibraryRouteImport } from './routes/library'
+import { Route as PrivacyRouteImport } from './routes/privacy'
+import { Route as QuranRouteImport } from './routes/quran'
+import { Route as SettingsRouteImport } from './routes/settings'
+import { Route as StoriesRouteImport } from './routes/stories'
+import { Route as SupportRouteImport } from './routes/support'
+import { Route as TermsRouteImport } from './routes/terms'
+import { Route as TodayRouteImport } from './routes/today'
 import { Route as ApiTranslateRouteImport } from './routes/api/translate'
+import { Route as ApiTtsRouteImport } from './routes/api/tts'
+import { Route as MoodIdRouteImport } from './routes/mood.$id'
+import { Route as StoryIdRouteImport } from './routes/story.$id'
+import { Route as SurahNumberRouteImport } from './routes/surah.$number'
 import { Route as ApiPublicKalimaTtsHashRouteImport } from './routes/api/public/kalima-tts.$hash'
 import { Route as ApiPublicQuranAudioReciterAyahRouteImport } from './routes/api/public/quran-audio.$reciter.$ayah'
 
-const TodayRoute = TodayRouteImport.update({
-  id: '/today',
-  path: '/today',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const TermsRoute = TermsRouteImport.update({
-  id: '/terms',
-  path: '/terms',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const StoriesRoute = StoriesRouteImport.update({
-  id: '/stories',
-  path: '/stories',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const SettingsRoute = SettingsRouteImport.update({
-  id: '/settings',
-  path: '/settings',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const QuranRoute = QuranRouteImport.update({
-  id: '/quran',
-  path: '/quran',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const PrivacyRoute = PrivacyRouteImport.update({
-  id: '/privacy',
-  path: '/privacy',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const LibraryRoute = LibraryRouteImport.update({
-  id: '/library',
-  path: '/library',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const JourneyRoute = JourneyRouteImport.update({
-  id: '/journey',
-  path: '/journey',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ExploreRoute = ExploreRouteImport.update({
-  id: '/explore',
-  path: '/explore',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const DhikrRoute = DhikrRouteImport.update({
-  id: '/dhikr',
-  path: '/dhikr',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const CalendarRoute = CalendarRouteImport.update({
-  id: '/calendar',
-  path: '/calendar',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AuthRoute = AuthRouteImport.update({
-  id: '/auth',
-  path: '/auth',
+const IndexRoute = IndexRouteImport.update({
+  id: '/',
+  path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AnimateRoute = AnimateRouteImport.update({
@@ -96,24 +42,74 @@ const AnimateRoute = AnimateRouteImport.update({
   path: '/animate',
   getParentRoute: () => rootRouteImport,
 } as any)
-const IndexRoute = IndexRouteImport.update({
-  id: '/',
-  path: '/',
+const AuthRoute = AuthRouteImport.update({
+  id: '/auth',
+  path: '/auth',
   getParentRoute: () => rootRouteImport,
 } as any)
-const SurahNumberRoute = SurahNumberRouteImport.update({
-  id: '/surah/$number',
-  path: '/surah/$number',
+const CalendarRoute = CalendarRouteImport.update({
+  id: '/calendar',
+  path: '/calendar',
   getParentRoute: () => rootRouteImport,
 } as any)
-const StoryIdRoute = StoryIdRouteImport.update({
-  id: '/story/$id',
-  path: '/story/$id',
+const DhikrRoute = DhikrRouteImport.update({
+  id: '/dhikr',
+  path: '/dhikr',
   getParentRoute: () => rootRouteImport,
 } as any)
-const MoodIdRoute = MoodIdRouteImport.update({
-  id: '/mood/$id',
-  path: '/mood/$id',
+const ExploreRoute = ExploreRouteImport.update({
+  id: '/explore',
+  path: '/explore',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const JourneyRoute = JourneyRouteImport.update({
+  id: '/journey',
+  path: '/journey',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LibraryRoute = LibraryRouteImport.update({
+  id: '/library',
+  path: '/library',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PrivacyRoute = PrivacyRouteImport.update({
+  id: '/privacy',
+  path: '/privacy',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const QuranRoute = QuranRouteImport.update({
+  id: '/quran',
+  path: '/quran',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SettingsRoute = SettingsRouteImport.update({
+  id: '/settings',
+  path: '/settings',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const StoriesRoute = StoriesRouteImport.update({
+  id: '/stories',
+  path: '/stories',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SupportRoute = SupportRouteImport.update({
+  id: '/support',
+  path: '/support',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TermsRoute = TermsRouteImport.update({
+  id: '/terms',
+  path: '/terms',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TodayRoute = TodayRouteImport.update({
+  id: '/today',
+  path: '/today',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiTranslateRoute = ApiTranslateRouteImport.update({
+  id: '/api/translate',
+  path: '/api/translate',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ApiTtsRoute = ApiTtsRouteImport.update({
@@ -121,9 +117,19 @@ const ApiTtsRoute = ApiTtsRouteImport.update({
   path: '/api/tts',
   getParentRoute: () => rootRouteImport,
 } as any)
-const ApiTranslateRoute = ApiTranslateRouteImport.update({
-  id: '/api/translate',
-  path: '/api/translate',
+const MoodIdRoute = MoodIdRouteImport.update({
+  id: '/mood/$id',
+  path: '/mood/$id',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const StoryIdRoute = StoryIdRouteImport.update({
+  id: '/story/$id',
+  path: '/story/$id',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SurahNumberRoute = SurahNumberRouteImport.update({
+  id: '/surah/$number',
+  path: '/surah/$number',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ApiPublicKalimaTtsHashRoute = ApiPublicKalimaTtsHashRouteImport.update({
@@ -151,6 +157,7 @@ export interface FileRoutesByFullPath {
   '/quran': typeof QuranRoute
   '/settings': typeof SettingsRoute
   '/stories': typeof StoriesRoute
+  '/support': typeof SupportRoute
   '/terms': typeof TermsRoute
   '/today': typeof TodayRoute
   '/api/translate': typeof ApiTranslateRoute
@@ -174,6 +181,7 @@ export interface FileRoutesByTo {
   '/quran': typeof QuranRoute
   '/settings': typeof SettingsRoute
   '/stories': typeof StoriesRoute
+  '/support': typeof SupportRoute
   '/terms': typeof TermsRoute
   '/today': typeof TodayRoute
   '/api/translate': typeof ApiTranslateRoute
@@ -198,6 +206,7 @@ export interface FileRoutesById {
   '/quran': typeof QuranRoute
   '/settings': typeof SettingsRoute
   '/stories': typeof StoriesRoute
+  '/support': typeof SupportRoute
   '/terms': typeof TermsRoute
   '/today': typeof TodayRoute
   '/api/translate': typeof ApiTranslateRoute
@@ -223,6 +232,7 @@ export interface FileRouteTypes {
     | '/quran'
     | '/settings'
     | '/stories'
+    | '/support'
     | '/terms'
     | '/today'
     | '/api/translate'
@@ -246,6 +256,7 @@ export interface FileRouteTypes {
     | '/quran'
     | '/settings'
     | '/stories'
+    | '/support'
     | '/terms'
     | '/today'
     | '/api/translate'
@@ -269,6 +280,7 @@ export interface FileRouteTypes {
     | '/quran'
     | '/settings'
     | '/stories'
+    | '/support'
     | '/terms'
     | '/today'
     | '/api/translate'
@@ -293,6 +305,7 @@ export interface RootRouteChildren {
   QuranRoute: typeof QuranRoute
   SettingsRoute: typeof SettingsRoute
   StoriesRoute: typeof StoriesRoute
+  SupportRoute: typeof SupportRoute
   TermsRoute: typeof TermsRoute
   TodayRoute: typeof TodayRoute
   ApiTranslateRoute: typeof ApiTranslateRoute
@@ -306,88 +319,11 @@ export interface RootRouteChildren {
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
-    '/today': {
-      id: '/today'
-      path: '/today'
-      fullPath: '/today'
-      preLoaderRoute: typeof TodayRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/terms': {
-      id: '/terms'
-      path: '/terms'
-      fullPath: '/terms'
-      preLoaderRoute: typeof TermsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/stories': {
-      id: '/stories'
-      path: '/stories'
-      fullPath: '/stories'
-      preLoaderRoute: typeof StoriesRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/settings': {
-      id: '/settings'
-      path: '/settings'
-      fullPath: '/settings'
-      preLoaderRoute: typeof SettingsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/quran': {
-      id: '/quran'
-      path: '/quran'
-      fullPath: '/quran'
-      preLoaderRoute: typeof QuranRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/privacy': {
-      id: '/privacy'
-      path: '/privacy'
-      fullPath: '/privacy'
-      preLoaderRoute: typeof PrivacyRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/library': {
-      id: '/library'
-      path: '/library'
-      fullPath: '/library'
-      preLoaderRoute: typeof LibraryRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/journey': {
-      id: '/journey'
-      path: '/journey'
-      fullPath: '/journey'
-      preLoaderRoute: typeof JourneyRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/explore': {
-      id: '/explore'
-      path: '/explore'
-      fullPath: '/explore'
-      preLoaderRoute: typeof ExploreRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/dhikr': {
-      id: '/dhikr'
-      path: '/dhikr'
-      fullPath: '/dhikr'
-      preLoaderRoute: typeof DhikrRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/calendar': {
-      id: '/calendar'
-      path: '/calendar'
-      fullPath: '/calendar'
-      preLoaderRoute: typeof CalendarRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/auth': {
-      id: '/auth'
-      path: '/auth'
-      fullPath: '/auth'
-      preLoaderRoute: typeof AuthRouteImport
+    '/': {
+      id: '/'
+      path: '/'
+      fullPath: '/'
+      preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/animate': {
@@ -397,32 +333,102 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AnimateRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/': {
-      id: '/'
-      path: '/'
-      fullPath: '/'
-      preLoaderRoute: typeof IndexRouteImport
+    '/auth': {
+      id: '/auth'
+      path: '/auth'
+      fullPath: '/auth'
+      preLoaderRoute: typeof AuthRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/surah/$number': {
-      id: '/surah/$number'
-      path: '/surah/$number'
-      fullPath: '/surah/$number'
-      preLoaderRoute: typeof SurahNumberRouteImport
+    '/calendar': {
+      id: '/calendar'
+      path: '/calendar'
+      fullPath: '/calendar'
+      preLoaderRoute: typeof CalendarRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/story/$id': {
-      id: '/story/$id'
-      path: '/story/$id'
-      fullPath: '/story/$id'
-      preLoaderRoute: typeof StoryIdRouteImport
+    '/dhikr': {
+      id: '/dhikr'
+      path: '/dhikr'
+      fullPath: '/dhikr'
+      preLoaderRoute: typeof DhikrRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/mood/$id': {
-      id: '/mood/$id'
-      path: '/mood/$id'
-      fullPath: '/mood/$id'
-      preLoaderRoute: typeof MoodIdRouteImport
+    '/explore': {
+      id: '/explore'
+      path: '/explore'
+      fullPath: '/explore'
+      preLoaderRoute: typeof ExploreRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/journey': {
+      id: '/journey'
+      path: '/journey'
+      fullPath: '/journey'
+      preLoaderRoute: typeof JourneyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/library': {
+      id: '/library'
+      path: '/library'
+      fullPath: '/library'
+      preLoaderRoute: typeof LibraryRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/privacy': {
+      id: '/privacy'
+      path: '/privacy'
+      fullPath: '/privacy'
+      preLoaderRoute: typeof PrivacyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/quran': {
+      id: '/quran'
+      path: '/quran'
+      fullPath: '/quran'
+      preLoaderRoute: typeof QuranRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/settings': {
+      id: '/settings'
+      path: '/settings'
+      fullPath: '/settings'
+      preLoaderRoute: typeof SettingsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/stories': {
+      id: '/stories'
+      path: '/stories'
+      fullPath: '/stories'
+      preLoaderRoute: typeof StoriesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/support': {
+      id: '/support'
+      path: '/support'
+      fullPath: '/support'
+      preLoaderRoute: typeof SupportRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/terms': {
+      id: '/terms'
+      path: '/terms'
+      fullPath: '/terms'
+      preLoaderRoute: typeof TermsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/today': {
+      id: '/today'
+      path: '/today'
+      fullPath: '/today'
+      preLoaderRoute: typeof TodayRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/translate': {
+      id: '/api/translate'
+      path: '/api/translate'
+      fullPath: '/api/translate'
+      preLoaderRoute: typeof ApiTranslateRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/api/tts': {
@@ -432,11 +438,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ApiTtsRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/api/translate': {
-      id: '/api/translate'
-      path: '/api/translate'
-      fullPath: '/api/translate'
-      preLoaderRoute: typeof ApiTranslateRouteImport
+    '/mood/$id': {
+      id: '/mood/$id'
+      path: '/mood/$id'
+      fullPath: '/mood/$id'
+      preLoaderRoute: typeof MoodIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/story/$id': {
+      id: '/story/$id'
+      path: '/story/$id'
+      fullPath: '/story/$id'
+      preLoaderRoute: typeof StoryIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/surah/$number': {
+      id: '/surah/$number'
+      path: '/surah/$number'
+      fullPath: '/surah/$number'
+      preLoaderRoute: typeof SurahNumberRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/api/public/kalima-tts/$hash': {
@@ -469,6 +489,7 @@ const rootRouteChildren: RootRouteChildren = {
   QuranRoute: QuranRoute,
   SettingsRoute: SettingsRoute,
   StoriesRoute: StoriesRoute,
+  SupportRoute: SupportRoute,
   TermsRoute: TermsRoute,
   TodayRoute: TodayRoute,
   ApiTranslateRoute: ApiTranslateRoute,

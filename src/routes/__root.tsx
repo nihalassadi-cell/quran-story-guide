@@ -1,4 +1,4 @@
-import { Outlet, Link, createRootRoute, HeadContent, Scripts, useRouter } from "@tanstack/react-router";
+import { Outlet, Link, createRootRoute, HeadContent, Scripts, useRouter, useRouterState } from "@tanstack/react-router";
 import { useEffect } from "react";
 import { Onboarding } from "@/components/Onboarding";
 import { setScreen } from "@/lib/analytics";
@@ -83,15 +83,16 @@ function RootShell({ children }: { children: React.ReactNode }) {
 
 function RootComponent() {
   const router = useRouter();
+  const pathname = useRouterState({ select: (state) => state.location.pathname });
+  const isPublicWebsitePage = pathname === "/" || pathname === "/support";
   useEffect(() => {
-    // Fresh app session (cold load / refresh / PWA open): always land on Today,
-    // except when deep-linking into a reader/story/auth flow.
+    // Keep website pages and direct links; the app's fresh-session default remains Today.
     try {
       const fresh = !sessionStorage.getItem("noor:session");
       sessionStorage.setItem("noor:session", "1");
       if (fresh) {
         const p = router.state.location.pathname;
-        const keep = p === "/calendar" || p.startsWith("/surah/") || p.startsWith("/story/") || p.startsWith("/mood/") || p.startsWith("/auth") || p.startsWith("/privacy") || p.startsWith("/terms");
+        const keep = p === "/" || p === "/support" || p === "/calendar" || p.startsWith("/surah/") || p.startsWith("/story/") || p.startsWith("/mood/") || p.startsWith("/auth") || p.startsWith("/privacy") || p.startsWith("/terms");
         if (!keep && p !== "/today") {
           router.navigate({ to: "/today", replace: true });
         }
@@ -107,7 +108,7 @@ function RootComponent() {
   return (
     <>
       <Outlet />
-      <Onboarding />
+      {!isPublicWebsitePage && <Onboarding />}
       <Toaster position="top-center" richColors theme="light" />
     </>
   );
