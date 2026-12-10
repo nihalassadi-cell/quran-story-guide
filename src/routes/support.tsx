@@ -20,7 +20,7 @@ const SUPPORT_CSS = `
 .noor-support-kicker { color:var(--gold-soft); font-size:13px; letter-spacing:.16em; text-transform:uppercase; }
 .noor-support-title { margin:16px 0 24px; color:var(--cream); font-family:"Cormorant Garamond",serif; font-size:52px; font-weight:600; line-height:1.08; }
 .noor-support-copy { max-width:640px; margin:0 auto 16px; color:var(--muted); font-size:17px; font-weight:300; line-height:1.8; }
-.noor-support-email { display:inline-block; margin-top:18px; padding:12px 0; color:var(--gold); font-size:18px; font-weight:500; text-underline-offset:5px; }
+.noor-support-email { display:inline-block; margin-top:18px; padding:12px 0; color:var(--gold); font-size:18px; font-weight:500; text-decoration:underline; text-underline-offset:5px; }
 .noor-support-footer { display:flex; align-items:center; justify-content:space-between; gap:16px; padding:20px 0 28px; border-top:1px solid var(--line); color:rgba(247,242,228,.55); font-size:13px; }
 .noor-support-footer a { color:var(--gold-soft); text-underline-offset:4px; }
 @media (max-width:560px) { .noor-support-shell { width:min(100% - 36px, 1040px); } .noor-support-header { padding:20px 0; } .noor-support-main { padding:64px 0 72px; } .noor-support-title { font-size:42px; } .noor-support-copy { font-size:16px; } .noor-support-footer { align-items:flex-start; flex-direction:column; } }

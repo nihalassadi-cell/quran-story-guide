@@ -1,5 +1,6 @@
-import { Outlet, Link, createRootRoute, HeadContent, Scripts, useRouter, useRouterState } from "@tanstack/react-router";
+import { Outlet, Link, createRootRoute, HeadContent, Scripts, notFound, useRouter, useRouterState } from "@tanstack/react-router";
 import { useEffect } from "react";
+import { Capacitor } from "@capacitor/core";
 import { Onboarding } from "@/components/Onboarding";
 import { setScreen } from "@/lib/analytics";
 import { Toaster } from "sonner";
@@ -31,6 +32,14 @@ function NotFoundComponent() {
 }
 
 export const Route = createRootRoute({
+  beforeLoad: ({ location }) => {
+    const publicWebsitePaths = ["/", "/support", "/privacy", "/terms"];
+    const isPublicWebsitePath = publicWebsitePaths.includes(location.pathname);
+    const isApiPath = location.pathname.startsWith("/api/");
+    if (typeof window !== "undefined" && !Capacitor.isNativePlatform() && !isPublicWebsitePath && !isApiPath) {
+      throw notFound();
+    }
+  },
   head: () => ({
     meta: [
       { charSet: "utf-8" },
@@ -84,7 +93,9 @@ function RootShell({ children }: { children: React.ReactNode }) {
 function RootComponent() {
   const router = useRouter();
   const pathname = useRouterState({ select: (state) => state.location.pathname });
-  const isPublicWebsitePage = pathname === "/" || pathname === "/support";
+  const isNativePlatform = Capacitor.isNativePlatform();
+  const isPublicWebsitePage = !isNativePlatform && ["/", "/support", "/privacy", "/terms"].includes(pathname);
+  const isHiddenWebsiteAppRoute = !isNativePlatform && !isPublicWebsitePage && !pathname.startsWith("/api/");
   useEffect(() => {
     // Keep website pages and direct links; the app's fresh-session default remains Today.
     try {
@@ -107,8 +118,8 @@ function RootComponent() {
 
   return (
     <>
-      <Outlet />
-      {!isPublicWebsitePage && <Onboarding />}
+      {isHiddenWebsiteAppRoute ? <NotFoundComponent /> : <Outlet />}
+      {!isPublicWebsitePage && !isHiddenWebsiteAppRoute && pathname !== "/" && <Onboarding />}
       <Toaster position="top-center" richColors theme="light" />
     </>
   );

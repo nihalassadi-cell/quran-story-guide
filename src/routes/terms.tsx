@@ -1,5 +1,4 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
-import { AppShell } from "@/components/AppShell";
+import { createFileRoute } from "@tanstack/react-router";
 
 export const Route = createFileRoute("/terms")({
   head: () => ({
@@ -20,14 +19,8 @@ export const Route = createFileRoute("/terms")({
 
 function TermsPage() {
   return (
-    <AppShell>
+    <div className="min-h-screen bg-background">
       <div className="max-w-2xl mx-auto px-4 pt-8 pb-16">
-        <div className="mb-6">
-          <Link to="/settings" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
-            ← Back to Settings
-          </Link>
-        </div>
-
         <h1 className="text-3xl font-bold gold-text mb-2">Terms and Conditions</h1>
         <p className="text-sm text-muted-foreground mb-8">
           Last updated: {new Date().toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" })}
@@ -143,6 +136,6 @@ function TermsPage() {
           </section>
         </div>
       </div>
-    </AppShell>
+    </div>
   );
 }
