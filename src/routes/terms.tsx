@@ -123,8 +123,8 @@ function TermsPage() {
             <h2 className="text-xl font-semibold text-foreground mb-2">11. Contact Us</h2>
             <p>
               If you have any questions regarding these Terms and Conditions, please contact us at{" "}
-              <a href="mailto:nihal.assadi@gmail.com" className="text-primary hover:underline">
-                nihal.assadi@gmail.com
+              <a href="mailto:mailme.noorguides@gmail.com" className="text-primary hover:underline">
+                mailme.noorguides@gmail.com
               </a>.
             </p>
           </section>

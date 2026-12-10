@@ -1,7 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import noorLogo from "@/assets/noor-logo.png.asset.json";
 
-const SUPPORT_EMAIL = "nihal.assadi@gmail.com";
+const SUPPORT_EMAIL = "mailme.noorguides@gmail.com";
 
 const SUPPORT_CSS = `
 .noor-support { --deep:#07271d; --deep-2:#0b3527; --line:rgba(232,200,116,.22); --gold:#e8c874; --gold-soft:#f4e3b8; --cream:#f7f2e4; --muted:rgba(247,242,228,.72); position:relative; isolation:isolate; min-height:100vh; overflow:hidden; background:var(--deep); color:var(--cream); font-family:"Outfit",sans-serif; }
